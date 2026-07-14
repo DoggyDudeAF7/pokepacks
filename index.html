@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh Pokémon booster packs for collectors and players.">
+  <title>Pack Party — Pokémon Booster Packs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ticker" aria-label="Store announcements">
+    <div><span>ALL PACKS $11</span><b>✦</b><span>FREE SHIPPING OVER $30</span><b>✦</b><span>PACKED WITH CARE</span><b>✦</b><span>ALL PACKS $11</span><b>✦</b><span>FREE SHIPPING OVER $30</span></div>
+  </div>
+
+  <header>
+    <a class="logo" href="#top" aria-label="Pack Party home"><i></i>PACK PARTY!</a>
+    <nav aria-label="Main navigation">
+      <a href="#packs">Packs</a>
+      <a href="#about">How it works</a>
+      <a href="#footer">Contact</a>
+    </nav>
+    <button class="cart-trigger" type="button" aria-label="Open shopping bag">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 13H5L6 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+      <span>Bag</span><b class="cart-count">0</b>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">YOUR NEXT FAVOURITE CARD IS IN HERE. MAYBE.</p>
+        <h1>Rip a pack.<br><em>Find some magic.</em></h1>
+        <p>Fresh, factory-sealed Pokémon booster packs. Every pack is eleven bucks. No confusing prices, no fuss.</p>
+        <a class="big-button" href="#packs">Pick your packs <span>↓</span></a>
+        <div class="tiny-proof"><span>★★★★★</span> 4.9 from happy collectors</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="burst"></div>
+        <div class="display-pack pack-a"><span>⚡</span><small>SPARK</small></div>
+        <div class="display-pack pack-b"><span>✦</span><small>PRISM</small></div>
+        <div class="display-pack pack-c"><span>🔥</span><small>SURGE</small></div>
+        <i class="doodle d1">✦</i><i class="doodle d2">●</i><i class="doodle d3">★</i>
+      </div>
+    </section>
+
+    <section class="quick-points" id="about">
+      <div><b>01</b><span><strong>Choose your set</strong><small>Old favourites or new releases</small></span></div>
+      <div><b>02</b><span><strong>We pack it safely</strong><small>Protected and shipped fast</small></span></div>
+      <div><b>03</b><span><strong>Enjoy the rip</strong><small>Cross your fingers for a hit</small></span></div>
+    </section>
+
+    <section class="catalog" id="packs">
+      <div class="catalog-title">
+        <div><p class="kicker">THE GOOD STUFF</p><h2>Choose your packs</h2></div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <input id="search" type="search" placeholder="Search packs..." aria-label="Search packs">
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all">Everything</button>
+        <button class="filter" data-filter="new">New stuff</button>
+        <button class="filter" data-filter="classic">Fan favourites</button>
+        <button class="filter" data-filter="bundle">Bundles</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="no-results" hidden><span>:(</span><h3>No packs found</h3><p>Try searching for something else.</p></div>
+    </section>
+
+    <section class="banner">
+      <div class="banner-ball" aria-hidden="true"><i></i></div>
+      <div><p class="kicker">CAN'T DECIDE?</p><h2>Let us pick for you.</h2><p>Grab the mystery mix and get a surprise selection of sealed packs.</p></div>
+      <button class="big-button add-mystery" type="button">Add mystery mix <span>+</span></button>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <a class="logo" href="#top"><i></i>PACK PARTY!</a>
+    <p>Fresh packs. Good times. Big pulls.</p>
+    <p class="legal">Pokémon and related names belong to their respective owners.<br>© 2026 Pack Party</p>
+  </footer>
+
+  <div class="shade" aria-hidden="true"></div>
+
+  <aside class="cart" aria-hidden="true" aria-label="Shopping bag">
+    <div class="drawer-head"><div><p class="kicker">YOUR BAG</p><h2>Ready to rip?</h2></div><button class="drawer-close" type="button" aria-label="Close bag">×</button></div>
+    <div class="cart-list"></div>
+    <div class="empty-bag"><span>○</span><h3>Your bag is empty</h3><p>Pick a pack. Any pack.</p></div>
+    <div class="cart-bottom">
+      <div class="cart-subtotal"><span>Subtotal</span><strong>$0.00</strong></div>
+      <small>Shipping is $2, or free when you spend over $30.</small>
+      <button class="checkout-trigger" type="button">Go to checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <section class="checkout" aria-hidden="true" aria-label="Checkout">
+    <button class="checkout-close" type="button" aria-label="Close checkout">×</button>
+    <div class="checkout-form-side">
+      <a class="logo" href="#top"><i></i>PACK PARTY!</a>
+      <p class="checkout-back">Secure checkout</p>
+      <form id="checkout-form">
+        <h2>Where should we send it?</h2>
+        <div class="form-grid">
+          <label class="wide"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+          <label><span>First name</span><input name="firstName" autocomplete="given-name" required></label>
+          <label><span>Last name</span><input name="lastName" autocomplete="family-name" required></label>
+          <label class="wide"><span>Address</span><input name="address" autocomplete="street-address" required></label>
+          <label><span>Suburb</span><input name="suburb" autocomplete="address-level2" required></label>
+          <label><span>Postcode</span><input name="postcode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="postal-code" required></label>
+          <label class="wide"><span>State</span><select name="state" required><option value="">Select a state</option><option>ACT</option><option>NSW</option><option>NT</option><option>QLD</option><option>SA</option><option>TAS</option><option>VIC</option><option>WA</option></select></label>
+        </div>
+        <div class="payment-box"><span>🔒</span><div><strong>Demo checkout</strong><small>No card will be charged. A live store would connect a secure payment provider here.</small></div></div>
+        <button class="place-order" type="submit">Place order <strong>$0.00</strong></button>
+      </form>
+      <div class="success" hidden><span>✓</span><p class="kicker">ORDER CONFIRMED</p><h2>Nice one!</h2><p>Your order <b class="order-number"></b> is in. We saved the details in this browser.</p><button class="done-button" type="button">Back to the shop</button></div>
+    </div>
+    <aside class="order-side"><h3>Your order</h3><div class="order-items"></div><div class="order-line"><span>Subtotal</span><b class="order-subtotal">$0.00</b></div><div class="order-line"><span>Shipping</span><b class="order-shipping">$0.00</b></div><div class="order-total"><span>Total <small>AUD</small></span><b>$0.00</b></div></aside>
+  </section>
+
+  <div class="toast" role="status">Added to your bag!</div>
+  <script src="script.js"></script>
+</body>
+</html>
